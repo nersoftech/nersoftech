@@ -60,7 +60,7 @@ We pick the right tools for each project. Common stack choices include:
 
 This GitHub organization hosts open-source tools, starter templates, client-facing demos, and internal projects from MikeSoft Studio.
 
-> **Looking for our main website?** Visit [mikesoftstudio.com](https://mikesoftstudio.com) — or use our [project calculator](https://mikesoftstudio.com/calculator) for a quick estimate.
+> **Looking for our main website?** Visit [mikesoftstudio.com](https://mikesoftstudio.com).
 
 ---
 
@@ -69,7 +69,6 @@ This GitHub organization hosts open-source tools, starter templates, client-faci
 Have a project in mind? We'd love to hear from you.
 
 - **Website:** [mikesoftstudio.com](https://mikesoftstudio.com)
-- **Get an estimate:** [mikesoftstudio.com/calculator](https://mikesoftstudio.com/calculator)
 - **Contact:** [mikesoftstudio.com/contact](https://mikesoftstudio.com/contact)
 - **Email:** [mikesoftstudio@gmail.com](mailto:mikesoftstudio@gmail.com)
 - **WhatsApp:** [+233 53 658 3380](https://wa.me/233536583380)
@@ -87,6 +86,6 @@ Have a project in mind? We'd love to hear from you.
 ---
 
 <p align="center">
-  <strong>Built with care in Ghana 🇬🇭</strong><br/>
+  <strong>Built with care in Ghana</strong><br/>
   © MikeSoft Studio. All rights reserved.
 </p>
