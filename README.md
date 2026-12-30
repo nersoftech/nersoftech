@@ -1,18 +1,18 @@
-# MikeSoft Studio
+# NerSoft Technologies
 
 **Creating Software Solutions for Business Needs**
 
 We design and build web, mobile, and custom software that scales — with clear timelines, clean execution, and long-term support for businesses.
 
-[![Website](https://img.shields.io/badge/Website-mikesoftstudio.com-blue?style=for-the-badge)](https://mikesoftstudio.com)
+[![Website](https://img.shields.io/badge/Website-nersoftech.io-blue?style=for-the-badge)](https://nersoftech.io)
 [![Location](https://img.shields.io/badge/Location-Accra%2C%20Ghana-green?style=for-the-badge)](#)
-[![Email](https://img.shields.io/badge/Email-mikesoftstudio%40gmail.com-red?style=for-the-badge)](mailto:mikesoftstudio@gmail.com)
+[![Email](https://img.shields.io/badge/Email-nersoftech%40gmail.com-red?style=for-the-badge)](mailto:nersoftech@gmail.com)
 
 ---
 
 ## About us
 
-**MikeSoft Studio** is a software studio based in **Accra, Ghana**. We help businesses turn ideas into websites, online stores, dashboards, and custom tools — without unclear pricing or last-minute surprises.
+**NerSoft Technologies** is a software company based in **Accra, Ghana**. We help businesses turn ideas into websites, online stores, dashboards, and custom tools — without unclear pricing or last-minute surprises.
 
 We agree on scope, cost, and timeline **before** work starts, so you always know where your project stands.
 
@@ -58,9 +58,9 @@ We pick the right tools for each project. Common stack choices include:
 
 ## Repositories in this organization
 
-This GitHub organization hosts open-source tools, starter templates, client-facing demos, and internal projects from MikeSoft Studio.
+This GitHub organization hosts open-source tools, starter templates, client-facing demos, and internal projects from NerSoft Technologies.
 
-> **Looking for our main website?** Visit [mikesoftstudio.com](https://mikesoftstudio.com).
+> **Looking for our main website?** Visit [nersoftech.io](https://nersoftech.io).
 
 ---
 
@@ -68,9 +68,9 @@ This GitHub organization hosts open-source tools, starter templates, client-faci
 
 Have a project in mind? We'd love to hear from you.
 
-- **Website:** [mikesoftstudio.com](https://mikesoftstudio.com)
-- **Contact:** [mikesoftstudio.com/contact](https://mikesoftstudio.com/contact)
-- **Email:** [mikesoftstudio@gmail.com](mailto:mikesoftstudio@gmail.com)
+- **Website:** [nersoftech.io](https://nersoftech.io)
+- **Contact:** [nersoftech.io/contact](https://nersoftech.io/contact)
+- **Email:** [nersoftech@gmail.com](mailto:nersoftech@gmail.com)
 - **WhatsApp:** [+233 53 658 3380](https://wa.me/233536583380)
 - **Business hours:** Mon–Fri, 8am – 6pm (GMT)
 
@@ -78,14 +78,14 @@ Have a project in mind? We'd love to hear from you.
 
 ## Connect
 
-[![GitHub](https://img.shields.io/badge/GitHub-MikeSoft--Studio-181717?style=flat-square&logo=github)](https://github.com/mikesoftstudio)
-[![X](https://img.shields.io/badge/X-@mikesoftstudio-000000?style=flat-square&logo=x)](https://x.com/mikesoftstudio)
-[![Facebook](https://img.shields.io/badge/Facebook-mikesoftstudio-1877F2?style=flat-square&logo=facebook)](https://web.facebook.com/mikesoftstudio)
-[![TikTok](https://img.shields.io/badge/TikTok-@mikesoftstudio-000000?style=flat-square&logo=tiktok)](https://www.tiktok.com/@mikesoftstudio)
+[![GitHub](https://img.shields.io/badge/GitHub-nersoftech-181717?style=flat-square&logo=github)](https://github.com/nersoftech)
+[![X](https://img.shields.io/badge/X-@nersoftech-000000?style=flat-square&logo=x)](https://x.com/nersoftech)
+[![Facebook](https://img.shields.io/badge/Facebook-nersoftech-1877F2?style=flat-square&logo=facebook)](https://web.facebook.com/nersoftech)
+[![TikTok](https://img.shields.io/badge/TikTok-@nersoftech-000000?style=flat-square&logo=tiktok)](https://www.tiktok.com/@nersoftech)
 
 ---
 
 <p align="center">
   <strong>Built with care in Ghana</strong><br/>
-  © MikeSoft Studio. All rights reserved.
+  © NerSoft Technologies. All rights reserved.
 </p>
